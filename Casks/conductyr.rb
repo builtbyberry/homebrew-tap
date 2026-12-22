@@ -2,8 +2,7 @@ cask "conductyr" do
   version "0.1.0"
   sha256 "8115ef18f281eeacb036683fbf1921141c304b6c4b758471bb9bc11c50c61462"
 
-  url "https://github.com/builtbyberry/homebrew-tap/releases/download/conductyr-v#{version}/conductyr-#{version}-macos-universal.tar.gz",
-      verified: "github.com/builtbyberry/homebrew-tap/"
+  url "https://github.com/builtbyberry/homebrew-tap/releases/download/conductyr-v#{version}/conductyr-#{version}-macos-universal.tar.gz"
   name "Conductyr"
   desc "Run a fleet of coding agents through a release, unattended"
   homepage "https://conductyr.com/"
