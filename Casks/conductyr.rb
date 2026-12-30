@@ -1,6 +1,6 @@
 cask "conductyr" do
-  version "0.12.2"
-  sha256 "82294b832b145208be6c45f6555d997bf04896f9f557544170cb5ce0a997cfa5"
+  version "0.12.3"
+  sha256 "3903b5bde1db89e9fdbb6ef4bd47b94f038a08e0b3ba498084bb90c470649fbf"
 
   url "https://github.com/builtbyberry/homebrew-tap/releases/download/conductyr-v#{version}/conductyr-#{version}-macos-universal.tar.gz"
   name "Conductyr"
